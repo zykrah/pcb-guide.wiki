@@ -1,3 +1,5 @@
+This guide is **WORK IN PROGRESS**.
+
 ## Contents
 - [Introduction](https://github.com/zykrahgaming/pcb-guide/wiki/1.-Introduction)
 - [Basic Knowledge](https://github.com/zykrahgaming/pcb-guide/wiki/2.-Basic-Knowledge)
