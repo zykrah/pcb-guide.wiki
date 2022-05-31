@@ -6,6 +6,7 @@ A diagram I drew up, labelling components for a 32u4-based 2 layer Keyboard PCB.
 ## Notes
 - Rule of thumb, one 100nF decoupling cap per 5V pin.
 - This is just a guideline showing how to place and wire up the main components for a 32u4 board. How you connect things to your GPIO pins (ie column/row pins) will depend on you. You can connect any row/column pin to any of the marked GPIO pins. See the 32u4 Pinout [here](https://github.com/zykrah/pcb-guide/wiki/2.-Basic-Knowledge#mcu-pinouts-and-datasheets-wip) for more information. See other sections of this guide for more information about switch matrices.
+- Avoid crossing under your crystal area/traces with the 5V upstream trace. That's why it is a C/U shape.
 - Probably add more ground vias around everywhere and you should be good in terms of grounding.
 - The separated ground fill for the crystal isn't necessary.
 - I did not include the ESD chip/terminating resistors in the above diagram.
