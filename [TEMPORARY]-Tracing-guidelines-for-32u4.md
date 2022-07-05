@@ -1,3 +1,27 @@
+[WIP Notes for me] Three main parts:
+* USB/JST area
+  * Option 1: USB C?
+  * Option 2: JST?
+  * Option 3: Both USB and JST?
+  * ESD
+  * Fuse
+  * Data traces
+  * Voltage regulator (STM, RP2040)
+* MCU area (and other main components)
+  * MCU
+  * Decoupling capacitors
+  * Terminating Resistors
+  * Crystal
+  * Debugging header
+  * External Flash (RP2040)
+* Switch matrix
+  * Connecting Columns
+  * Connecting Rows (don't cross over important traces just yet)
+  * Bring all rows and columns near the MCU
+* (Extra)
+  * Other peripherals (e.g. OLED, etc)
+  * LEDs (ARGB/WS2812, ISSI)
+
 # Tracing/Routing Guideline 'Diagram'
 A diagram I drew up, labelling components for a 32u4-based 2 layer Keyboard PCB. Based on a board I made a while ago. Please read all the notes.
 
