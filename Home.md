@@ -1,6 +1,5 @@
-This guide is **WORK IN PROGRESS**.
-
-**UPDATE: I WILL CONTINUE THIS GUIDE [HERE](https://guide.zykrah.me/). THIS GUIDE MAY NOW BE OUTDATED.**
+# UPDATE: THERE IS A WEBSITE
+**I WILL CONTINUE THIS GUIDE [HERE](https://guide.zykrah.me/). THIS GUIDE MAY NOW BE OUTDATED.**
 
 ## Contents
 - [Introduction](https://github.com/zykrahgaming/pcb-guide/wiki/1.-Introduction)
